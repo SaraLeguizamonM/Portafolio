@@ -1,0 +1,26 @@
+:root {
+    --primary-pink: #ff6b9d;
+    --secondary-pink: #c44569;
+    --accent-purple: #8e44ad;
+    --dark-primary: #0a0a0a;
+    --dark-secondary: #1a1a1a;
+    --dark-accent: #2d2d2d;
+    --glow-color: #ff6b9d;
+    --text-light: #e8e8e8;
+    --text-muted: #b8b8b8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Rajdhani', sans-serif;
+    background: linear-gradient(135deg, var(--dark-primary) 0%, var(--dark-secondary) 50%, #2c1810 100%);
+    color: var(--text-light);
+    line-height: 1.6;
+    overflow-x: hidden;
+    cursor: none;
+}

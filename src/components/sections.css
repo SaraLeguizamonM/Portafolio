@@ -1,0 +1,141 @@
+/* Career Timeline Chart */
+.timeline-chart-container {
+    background: var(--dark-secondary);
+    border: 1px solid rgba(255, 107, 157, 0.3);
+    border-radius: 20px;
+    padding: 30px;
+    margin: 30px 0;
+    height: 500px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Navigation Enhanced */
+.nav-menu {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+    background: rgba(10, 10, 10, 0.9);
+    border: 1px solid rgba(255, 107, 157, 0.3);
+    border-radius: 15px;
+    padding: 20px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.nav-item {
+    display: block;
+    color: var(--text-light);
+    text-decoration: none;
+    padding: 12px 18px;
+    margin: 8px 0;
+    border-radius: 10px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+}
+
+.nav-item:hover {
+    background: linear-gradient(45deg, var(--primary-pink), var(--secondary-pink));
+    color: #ffffff;
+    transform: translateX(5px);
+    box-shadow: 0 4px 15px rgba(255, 107, 157, 0.3);
+}
+
+/* Section Titles Enhanced */
+.section-title {
+    font-family: 'Orbitron', monospace;
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 50px;
+    position: relative;
+    text-shadow: 
+        0 0 10px rgba(255, 107, 157, 0.8),
+        0 0 20px rgba(255, 107, 157, 0.6),
+        0 0 30px rgba(255, 107, 157, 0.4);
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--primary-pink), transparent);
+}
+
+/* Hero Section Enhanced */
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: 
+        radial-gradient(ellipse at top, rgba(255, 107, 157, 0.1), transparent),
+        linear-gradient(135deg, var(--dark-primary) 0%, var(--dark-secondary) 100%);
+    position: relative;
+    text-align: center;
+}
+
+.hero-content {
+    z-index: 2;
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+/* Chart Containers */
+.chart-container {
+    background: var(--dark-secondary);
+    border: 1px solid rgba(255, 107, 157, 0.2);
+    border-radius: 20px;
+    padding: 30px;
+    margin: 30px 0;
+    height: 450px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* Carousel Enhanced */
+.carousel-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    background: var(--dark-secondary);
+    border: 1px solid rgba(255, 107, 157, 0.2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.carousel-item {
+    min-width: 100%;
+    padding: 30px;
+    background: var(--dark-accent);
+    border-radius: 15px;
+    margin: 15px;
+    border: 1px solid rgba(255, 107, 157, 0.1);
+}
+
+/* Section Divider */
+.section-divider {
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--primary-pink), var(--secondary-pink), var(--primary-pink), transparent);
+    margin: 60px 0;
+    box-shadow: 0 0 10px rgba(255, 107, 157, 0.5);
+}
+
+/* Form Styles */
+.contact-form {
+    background: var(--dark-secondary);
+    border: 1px solid rgba(255, 107, 157, 0.2);
+    border-radius: 20px;
+    padding: 40px;
+    margin: 20px 0;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
